@@ -45,7 +45,7 @@ D[, st:=factor(SN[state], levels=SN)]; ord <- D[, .(m=median(chg)), by=engine][o
 print(dcast(D, engine~state, value.var="chg")[, lapply(.SD, function(x) if(is.numeric(x)) round(x,1) else x)])
 p3 <- ggplot(D, aes(chg, engine, colour=st)) + geom_vline(xintercept=0, colour=wl$context, linewidth=0.6) + geom_point(size=3.4, alpha=0.9) +
   scale_colour_manual(values=setNames(wl$cat, SN), name=NULL) + scale_x_continuous(labels=function(x) paste0(ifelse(x>0,"+",""), x, "%")) +
-  labs(x="Change in aboveground live stock over 50 years, no harvest", y=NULL) + theme_wl() + guides(colour=guide_legend(nrow=1))
+  labs(x="Change in live stock over 50 years, no harvest", y=NULL) + theme_wl() + guides(colour=guide_legend(nrow=1))
 sv(p3, "fig3_noharvest_50yr", 9, 5.2)
 
 ## Figure 4: Garcia shortfall and land value (four panels)
