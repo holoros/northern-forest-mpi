@@ -1,0 +1,12 @@
+# Corrected from trkB_nohv_only_2026-12-08.yml, which lacked owner_regimes and scale_rcp (yc_project.R failed at ifelse with a NULL default).
+name: trkB_no_harvest_only
+management:
+  - {id: no_harvest, harvest_multiplier: 0.0, landis_harvest_area_rate: 0.0}
+climate:
+  - {id: baseline, aliases: [not_modeled, none, current], scale_rcp: 0.0}
+owner_regimes:
+  default: NIPF
+  Industrial:   {type: clearcut, R: 45}
+  NIPF:         {type: partial, E: 20, f: 0.30}
+  State:        {type: partial, E: 25, f: 0.25}
+  Public-Other: {type: partial, E: 30, f: 0.15}
