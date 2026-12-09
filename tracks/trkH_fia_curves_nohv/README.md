@@ -1,0 +1,3 @@
+# FIA yield curve engine, no harvest rerun (demonstration)
+
+The first attempt (Cardinal job 17751119) failed in all six states: trkB_nohv_only_2026-12-08.yml lacked owner_regimes and scale_rcp, so yc_project.R stopped at ifelse with a NULL default. The corrected file trkB_nohv_only_2026-12-09.yml adds both (carried verbatim from the frozen set). Job 17765827 ran all six states, 50 years from 2025 to 2075, no harvest only (the curve engine has no annual area rule). Aboveground carbon change: ME +48%, NH +28%, VT +31%, MI +51%, WI +48%, MN +45%. Curves are fitted to FIA data (partly in sample); demonstration only.
