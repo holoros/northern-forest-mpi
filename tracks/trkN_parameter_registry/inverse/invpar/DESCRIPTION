@@ -1,0 +1,6 @@
+Package: invpar
+Title: Generalized Inverse Parameterization of Growth and Carbon Engines
+Version: 0.1.0
+Description: Calibrates engine parameters to FIA remeasurement targets and writes registry rows.
+License: file LICENSE
+Imports: dplyr, tibble, readr, stats, tools, parallel

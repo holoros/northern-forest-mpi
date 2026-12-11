@@ -1,0 +1,1112 @@
+{
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_gated/engine.yaml": {
+  "host": "cardinal",
+  "md5": "6373e04ef5c78ec0c84133cdabca372c",
+  "staged_copy": "_src/repo/engines/cbm_gated/engine.yaml"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_gated/adapter.py": {
+  "host": "cardinal",
+  "md5": "bf2a3649dd06a630b2d771bda85a8387",
+  "staged_copy": "_src/repo/engines/cbm_gated/adapter.py"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/calibration.json": {
+  "host": "cardinal",
+  "md5": "10ee6edafc69e64914a82be9e24c1e45",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/calibration.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/growth_and_yield.csv": {
+  "host": "cardinal",
+  "md5": "c4180610ec9b013198cd201e75ee002f",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/growth_and_yield.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "479cdef5aa46a829e323cb1e43fb2835",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/classifiers.csv": {
+  "host": "cardinal",
+  "md5": "27f85506c8dd9f98804949a3f7a6f726",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/classifiers.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/sit_config.json": {
+  "host": "cardinal",
+  "md5": "996f0537025c685128451a45e56526eb",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/sit_config.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/home_relocated/cbm_maine_data/processed/cbm_defaults_maine.db": {
+  "host": "cardinal",
+  "md5": "ff6b305ab16b5c074810f723865db3bf",
+  "staged_copy": "AIDB:ME"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_common/spinup.py": {
+  "host": "cardinal",
+  "md5": "582f6d4f65eaea7cc7c0d5903b0ec2e5",
+  "staged_copy": "_src/repo/engines/cbm_common/spinup.py"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/inventory.csv": {
+  "host": "cardinal",
+  "md5": "5190b2fc10cf37c452d080f097995684",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/inventory.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/disturbance_types.csv": {
+  "host": "cardinal",
+  "md5": "d4714b0246e63322753bf017b7f9d7dc",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/disturbance_types.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/transition_rules.csv": {
+  "host": "cardinal",
+  "md5": "23b5aa30aecc43e2585d761cdeffbdf7",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/transition_rules.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/work_no_harvest/disturbance_events.csv": {
+  "host": "cardinal",
+  "md5": "0164f62efc4fd3a00a3ef14d93042b72",
+  "staged_copy": "_src/out/cbm_gated_ME/work_no_harvest/disturbance_events.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/scripts/cbm_scen.py": {
+  "host": "cardinal",
+  "md5": "fad31f51a2f7c0149eaa8e52a6a0eac8",
+  "staged_copy": "_src/scripts/cbm_scen.py"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_ME/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "692b0bc6895edc8665c7302fa2f01d05",
+  "staged_copy": "_src/out/cbm_gated_ME/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/calibration.json": {
+  "host": "cardinal",
+  "md5": "4a0bf7ab41abb7aba43d05a28f6632f3",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/calibration.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/growth_and_yield.csv": {
+  "host": "cardinal",
+  "md5": "bd019a734c51067e594ee7bcfcffad90",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/growth_and_yield.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "479cdef5aa46a829e323cb1e43fb2835",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/classifiers.csv": {
+  "host": "cardinal",
+  "md5": "ebbb02908643ac324d8a50f3ea97cc44",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/classifiers.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/sit_config.json": {
+  "host": "cardinal",
+  "md5": "415513483e04e5086caba042b0f2b234",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/sit_config.json"
+ },
+ "/users/PUOM0008/crsfaaron/cbm_states/states/NH/data/processed/cbm_defaults_NH.db": {
+  "host": "cardinal",
+  "md5": "97728f042b07f6f1e7c4bed1d82089be",
+  "staged_copy": "AIDB:NH"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/inventory.csv": {
+  "host": "cardinal",
+  "md5": "52ea0eb566d469bd0c1103489c250262",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/inventory.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/disturbance_types.csv": {
+  "host": "cardinal",
+  "md5": "4e4b42ccb218c8a54cec055ebe01d2c0",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/disturbance_types.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/transition_rules.csv": {
+  "host": "cardinal",
+  "md5": "23b5aa30aecc43e2585d761cdeffbdf7",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/transition_rules.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/work_no_harvest/disturbance_events.csv": {
+  "host": "cardinal",
+  "md5": "e112caf765933052e9f56ab549cb8b7e",
+  "staged_copy": "_src/out/cbm_gated_NH/work_no_harvest/disturbance_events.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_NH/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "a670e62674bce75d37ca3fd4d4639e0c",
+  "staged_copy": "_src/out/cbm_gated_NH/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/calibration.json": {
+  "host": "cardinal",
+  "md5": "eb1650ab2e8ff2b0f1df8a37153c07a5",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/calibration.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/growth_and_yield.csv": {
+  "host": "cardinal",
+  "md5": "a6a37e0716932f733f8de9d3fc58987c",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/growth_and_yield.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "479cdef5aa46a829e323cb1e43fb2835",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/classifiers.csv": {
+  "host": "cardinal",
+  "md5": "ba6dbb6d9b07058927c55b7cee10f155",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/classifiers.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/sit_config.json": {
+  "host": "cardinal",
+  "md5": "35ef9f38f4a7a548b0d997cc8c14e307",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/sit_config.json"
+ },
+ "/users/PUOM0008/crsfaaron/cbm_states/states/VT/data/processed/cbm_defaults_VT.db": {
+  "host": "cardinal",
+  "md5": "9e510df33a6a7c2e196307f24cf4d9fe",
+  "staged_copy": "AIDB:VT"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/inventory.csv": {
+  "host": "cardinal",
+  "md5": "ba842ce74719d0a343e91c419e241652",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/inventory.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/disturbance_types.csv": {
+  "host": "cardinal",
+  "md5": "4e4b42ccb218c8a54cec055ebe01d2c0",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/disturbance_types.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/transition_rules.csv": {
+  "host": "cardinal",
+  "md5": "23b5aa30aecc43e2585d761cdeffbdf7",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/transition_rules.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/work_no_harvest/disturbance_events.csv": {
+  "host": "cardinal",
+  "md5": "e112caf765933052e9f56ab549cb8b7e",
+  "staged_copy": "_src/out/cbm_gated_VT/work_no_harvest/disturbance_events.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_VT/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "a781548cc447c8db47ea108565b58e7e",
+  "staged_copy": "_src/out/cbm_gated_VT/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/calibration.json": {
+  "host": "cardinal",
+  "md5": "8bdfa05c8478dd32eca4c9acb96b379b",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/calibration.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/growth_and_yield.csv": {
+  "host": "cardinal",
+  "md5": "ccecae297043a2ff42108f92573977b5",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/growth_and_yield.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "479cdef5aa46a829e323cb1e43fb2835",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/classifiers.csv": {
+  "host": "cardinal",
+  "md5": "8b9460cf3e924e81f82fca7830bf086d",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/classifiers.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/sit_config.json": {
+  "host": "cardinal",
+  "md5": "d72f82cef09e6a4115ed8fff40944c43",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/sit_config.json"
+ },
+ "/users/PUOM0008/crsfaaron/cbm_states/states/MI/data/processed/cbm_defaults_MI.db": {
+  "host": "cardinal",
+  "md5": "7bab81c70dd1b9e7ebc6271c14df06cf",
+  "staged_copy": "AIDB:MI"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/inventory.csv": {
+  "host": "cardinal",
+  "md5": "a18bd068e67c208b473c136b37984c13",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/inventory.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/disturbance_types.csv": {
+  "host": "cardinal",
+  "md5": "4e4b42ccb218c8a54cec055ebe01d2c0",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/disturbance_types.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/transition_rules.csv": {
+  "host": "cardinal",
+  "md5": "23b5aa30aecc43e2585d761cdeffbdf7",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/transition_rules.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/work_no_harvest/disturbance_events.csv": {
+  "host": "cardinal",
+  "md5": "e112caf765933052e9f56ab549cb8b7e",
+  "staged_copy": "_src/out/cbm_gated_MI/work_no_harvest/disturbance_events.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MI/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "2b3ddf37886d472586d84d9c7de067bc",
+  "staged_copy": "_src/out/cbm_gated_MI/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/calibration.json": {
+  "host": "cardinal",
+  "md5": "b1a777755857be7926ad60f5a94439c4",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/calibration.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/growth_and_yield.csv": {
+  "host": "cardinal",
+  "md5": "c047cf139609866c7043321c7805d480",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/growth_and_yield.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "479cdef5aa46a829e323cb1e43fb2835",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/classifiers.csv": {
+  "host": "cardinal",
+  "md5": "38f7e130e5dc8902ac87a7b8986ae9da",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/classifiers.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/sit_config.json": {
+  "host": "cardinal",
+  "md5": "41ec362dd9467df8a2df39e05fa7f695",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/sit_config.json"
+ },
+ "/users/PUOM0008/crsfaaron/cbm_states/states/WI/data/processed/cbm_defaults_WI.db": {
+  "host": "cardinal",
+  "md5": "ae356e705c6e4e339ee7dd5ca05f338b",
+  "staged_copy": "AIDB:WI"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/inventory.csv": {
+  "host": "cardinal",
+  "md5": "cb356171b01fcb98f404915d898c1b17",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/inventory.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/disturbance_types.csv": {
+  "host": "cardinal",
+  "md5": "4e4b42ccb218c8a54cec055ebe01d2c0",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/disturbance_types.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/transition_rules.csv": {
+  "host": "cardinal",
+  "md5": "23b5aa30aecc43e2585d761cdeffbdf7",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/transition_rules.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/work_no_harvest/disturbance_events.csv": {
+  "host": "cardinal",
+  "md5": "e112caf765933052e9f56ab549cb8b7e",
+  "staged_copy": "_src/out/cbm_gated_WI/work_no_harvest/disturbance_events.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_WI/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "4c274930589053e54d974f1841d93579",
+  "staged_copy": "_src/out/cbm_gated_WI/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/calibration.json": {
+  "host": "cardinal",
+  "md5": "ae7b10719787681b0b23d75ace0a7cba",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/calibration.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/growth_and_yield.csv": {
+  "host": "cardinal",
+  "md5": "aaccd2118a9ae0408f723295dc5c3864",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/growth_and_yield.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "479cdef5aa46a829e323cb1e43fb2835",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/classifiers.csv": {
+  "host": "cardinal",
+  "md5": "ea4fdf43dcb166223b494c099073efd6",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/classifiers.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/sit_config.json": {
+  "host": "cardinal",
+  "md5": "c9cf26848b997298a81f15f8d8513907",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/sit_config.json"
+ },
+ "/users/PUOM0008/crsfaaron/cbm_states/states/MN/data/processed/cbm_defaults_MN.db": {
+  "host": "cardinal",
+  "md5": "0a8dce888469806994b217fbb5e8aadf",
+  "staged_copy": "AIDB:MN"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/inventory.csv": {
+  "host": "cardinal",
+  "md5": "e1ec5572bff287424d1e37f19a799359",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/inventory.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/disturbance_types.csv": {
+  "host": "cardinal",
+  "md5": "4a41a21dc0e54bab1352d6e7caeadf85",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/disturbance_types.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/transition_rules.csv": {
+  "host": "cardinal",
+  "md5": "23b5aa30aecc43e2585d761cdeffbdf7",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/transition_rules.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/work_no_harvest/disturbance_events.csv": {
+  "host": "cardinal",
+  "md5": "119861e8ca14240ac1cd1d47276ea350",
+  "staged_copy": "_src/out/cbm_gated_MN/work_no_harvest/disturbance_events.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_MN/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "77eee199dbff26386c776ecda203e2b4",
+  "staged_copy": "_src/out/cbm_gated_MN/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/trackB_scenario_summary.csv": {
+  "host": "cardinal",
+  "md5": "dfd121456ea9ee3d3af5c6ae5a1bf645",
+  "staged_copy": "_src/trackB_scenario_summary.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/scripts/cbm_scen_cc.py": {
+  "host": "cardinal",
+  "md5": "479b48267b4e4e29b7379f475bd8b1e0",
+  "staged_copy": "_src/scripts/cbm_scen_cc.py"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_cc_ME/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "efa26f50f1533b335b6951a16804fd62",
+  "staged_copy": "_src/out/cbm_gated_cc_ME/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_gated_cc_MN/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "2e0128f072d923c1329b52e1b179adfe",
+  "staged_copy": "_src/out/cbm_gated_cc_MN/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_af/engine.yaml": {
+  "host": "cardinal",
+  "md5": "6cc5d027db59bcc82b1b771be90a8498",
+  "staged_copy": "_src/repo/engines/cbm_af/engine.yaml"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_af/presets/MI.yaml": {
+  "host": "cardinal",
+  "md5": "19390515d62265a1a0594eb7a529ef99",
+  "staged_copy": "_src/repo/engines/cbm_af/presets/MI.yaml"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/sit/meta.json": {
+  "host": "cardinal",
+  "md5": "22658654ca424eef0830686f14b192f6",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/sit/meta.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/h2pct/run_meta.json": {
+  "host": "cardinal",
+  "md5": "1eb9a1636e46e2802fbd259b76498037",
+  "staged_copy": "_src/out/cbm_af_MI/h2pct/run_meta.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/sit/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "11b719bd4b95a7dbae6d81d1fee1e8e4",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/sit/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_af/cbm_af/build.py": {
+  "host": "cardinal",
+  "md5": "0f11d20d0403f3f9f90a70b4fad5569d",
+  "staged_copy": "_src/repo/engines/cbm_af/cbm_af/build.py"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/diag/hist_fia.csv": {
+  "host": "cardinal",
+  "md5": "ade478ff966166a0cd9cae1fb998d2f3",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/diag/hist_fia.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/diag/dom_targets.csv": {
+  "host": "cardinal",
+  "md5": "472f4a2ca8a5dcf86023718191ca1029",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/diag/dom_targets.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_af/METHODS.md": {
+  "host": "cardinal",
+  "md5": "f87835bbcfd14fc9a64e457079a14b35",
+  "staged_copy": "_src/repo/engines/cbm_af/METHODS.md"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/diag/curve_fits.csv": {
+  "host": "cardinal",
+  "md5": "505830787a5cb78d64e1231895685a97",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/diag/curve_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/diag/curve_diag.csv": {
+  "host": "cardinal",
+  "md5": "e084ea3706a8aa10740c607f1cb7881b",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/diag/curve_diag.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/diag/v2b_calibration.csv": {
+  "host": "cardinal",
+  "md5": "32edc58d350bbdae5517743d87cc04cb",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/diag/v2b_calibration.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/build_h2pct/diag/removals_check.csv": {
+  "host": "cardinal",
+  "md5": "0cea1e9fd81d277fa459f12723e1ce9b",
+  "staged_copy": "_src/out/cbm_af_MI/build_h2pct/diag/removals_check.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/scripts/cbm_af_scen.py": {
+  "host": "cardinal",
+  "md5": "6b682ad6604caee2ef82c75f45b06fc9",
+  "staged_copy": "_src/scripts/cbm_af_scen.py"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MI/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "b7ef36305a5a792b587c00b13eb18d39",
+  "staged_copy": "_src/out/cbm_af_MI/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_af/presets/MN.yaml": {
+  "host": "cardinal",
+  "md5": "52501d36e7069b6273accff4c53712a2",
+  "staged_copy": "_src/repo/engines/cbm_af/presets/MN.yaml"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/sit/meta.json": {
+  "host": "cardinal",
+  "md5": "afb4774c8c22a3673d4ee7112bbd8717",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/sit/meta.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/h2pct/run_meta.json": {
+  "host": "cardinal",
+  "md5": "98bd478426ca18d468b8875b7a67c9bc",
+  "staged_copy": "_src/out/cbm_af_MN/h2pct/run_meta.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/sit/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "11b719bd4b95a7dbae6d81d1fee1e8e4",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/sit/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/diag/hist_fia.csv": {
+  "host": "cardinal",
+  "md5": "fce7d1c9c686ea3fd357cf5092e9d769",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/diag/hist_fia.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/diag/dom_targets.csv": {
+  "host": "cardinal",
+  "md5": "80c3cf59522b8f09dd077ebc7a6428cb",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/diag/dom_targets.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/diag/curve_fits.csv": {
+  "host": "cardinal",
+  "md5": "f1b2a09abfb3c1fa400be99a3d83b3c9",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/diag/curve_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/diag/curve_diag.csv": {
+  "host": "cardinal",
+  "md5": "66b3a2d031965273665438d180747bc5",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/diag/curve_diag.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/diag/v2b_calibration.csv": {
+  "host": "cardinal",
+  "md5": "62d5944dba9e0ffa4276912c4b31ce69",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/diag/v2b_calibration.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/build_h2pct/diag/removals_check.csv": {
+  "host": "cardinal",
+  "md5": "e50e203aef44de3ebdbaaaf2a5060d8f",
+  "staged_copy": "_src/out/cbm_af_MN/build_h2pct/diag/removals_check.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_MN/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "c08d0e0e1c72d211573f16a0a8c724f5",
+  "staged_copy": "_src/out/cbm_af_MN/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cbm_af/presets/WI.yaml": {
+  "host": "cardinal",
+  "md5": "81055511ac35bc5ee893a7fbbb96c0cc",
+  "staged_copy": "_src/repo/engines/cbm_af/presets/WI.yaml"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/sit/meta.json": {
+  "host": "cardinal",
+  "md5": "abb3436bb64fe8b4a7e916bdfa54c2fd",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/sit/meta.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/h2pct/run_meta.json": {
+  "host": "cardinal",
+  "md5": "ef932d22ffddd426f7cb248f739621b2",
+  "staged_copy": "_src/out/cbm_af_WI/h2pct/run_meta.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/sit/age_classes.csv": {
+  "host": "cardinal",
+  "md5": "11b719bd4b95a7dbae6d81d1fee1e8e4",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/sit/age_classes.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/diag/hist_fia.csv": {
+  "host": "cardinal",
+  "md5": "335fd7904226796f88e8872bb558d962",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/diag/hist_fia.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/diag/dom_targets.csv": {
+  "host": "cardinal",
+  "md5": "4d15f3bed0ebcb690c38712dcfd4b86d",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/diag/dom_targets.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/diag/curve_fits.csv": {
+  "host": "cardinal",
+  "md5": "cb51bddf981ee0c4a74a5170c005a453",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/diag/curve_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/diag/curve_diag.csv": {
+  "host": "cardinal",
+  "md5": "6cb1a879b128451036288be0d4cf1d95",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/diag/curve_diag.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/diag/v2b_calibration.csv": {
+  "host": "cardinal",
+  "md5": "475e6b1149c23770c9dc47b607c5162c",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/diag/v2b_calibration.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/build_h2pct/diag/removals_check.csv": {
+  "host": "cardinal",
+  "md5": "bf40388d4610cf23f0c1e8984ad389c8",
+  "staged_copy": "_src/out/cbm_af_WI/build_h2pct/diag/removals_check.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/cbm_af_WI/h2pct_spec.json": {
+  "host": "cardinal",
+  "md5": "fdf6f6d7a74a9a586f63e9fcfef4e35c",
+  "staged_copy": "_src/out/cbm_af_WI/h2pct_spec.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/h2pct/config/state_constants.csv": {
+  "host": "cardinal",
+  "md5": "0c2c9f9b2d2aa4c9ed615ddba2cef325",
+  "staged_copy": "_src/cem/ME/runs/h2pct/config/state_constants.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/h2pct/R/06_projection_engine.R": {
+  "host": "cardinal",
+  "md5": "3aa24c74b22e0d4858a7e38876ac0fd3",
+  "staged_copy": "_src/cem/ME/runs/h2pct/R/06_projection_engine.R"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/h2pct/R/02_cem_matching.R": {
+  "host": "cardinal",
+  "md5": "866202996b71821b750f207198c7c4c8",
+  "staged_copy": "_src/cem/ME/runs/h2pct/R/02_cem_matching.R"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/h2pct/R/00_config.R": {
+  "host": "cardinal",
+  "md5": "026a9152777b11274e6a27c2c6cf5080",
+  "staged_copy": "_src/cem/ME/runs/h2pct/R/00_config.R"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/cem/run_cem.sh": {
+  "host": "cardinal",
+  "md5": "8068862dd04d13f0383849cbbd00be4f",
+  "staged_copy": "_src/repo/engines/cem/run_cem.sh"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/h2pct/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "86955cfdc1a328ae0a5fea15ce9bed47",
+  "staged_copy": "_src/cem/ME/runs/h2pct/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/gate/run.log": {
+  "host": "cardinal",
+  "md5": "8c5b3099f3ae17ea5f8179b8d0bdf2a2",
+  "staged_copy": "_src/cem/ME/runs/gate/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/gate/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "e5dd0ded0dc1d7f1957b0841fca5543c",
+  "staged_copy": "_src/cem/ME/runs/gate/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/no_harvest/run.log": {
+  "host": "cardinal",
+  "md5": "2154587c66ccdb9562707997c14be6a0",
+  "staged_copy": "_src/cem/ME/runs/no_harvest/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/no_harvest/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "3f3ba3ce8fd73d0a89e4e5cb7a6e317b",
+  "staged_copy": "_src/cem/ME/runs/no_harvest/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/h2pct/run.log": {
+  "host": "cardinal",
+  "md5": "26f1efec8352b96d521dd090f1f7d00f",
+  "staged_copy": "_src/cem/ME/runs/h2pct/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/NH/runs/gate/run.log": {
+  "host": "cardinal",
+  "md5": "6c2acae769cec441b27a3dd7eaf0859c",
+  "staged_copy": "_src/cem/NH/runs/gate/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/NH/runs/gate/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "727f2778f3563a730006a2e2b33375bc",
+  "staged_copy": "_src/cem/NH/runs/gate/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/NH/runs/no_harvest/run.log": {
+  "host": "cardinal",
+  "md5": "2e94155afa9b54b313bb770884350dab",
+  "staged_copy": "_src/cem/NH/runs/no_harvest/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/NH/runs/no_harvest/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "02b96881738a47b70c66e4360821a516",
+  "staged_copy": "_src/cem/NH/runs/no_harvest/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/NH/runs/h2pct/run.log": {
+  "host": "cardinal",
+  "md5": "ffe25c31812a76995336343d5c6de7a3",
+  "staged_copy": "_src/cem/NH/runs/h2pct/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/NH/runs/h2pct/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "2af5618dca708c166c7189f9637eca3c",
+  "staged_copy": "_src/cem/NH/runs/h2pct/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/VT/runs/gate/run.log": {
+  "host": "cardinal",
+  "md5": "234e7c72e3a64a833b9950bd35452b16",
+  "staged_copy": "_src/cem/VT/runs/gate/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/VT/runs/gate/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "e8d1cb9b6292483df6cdddfe1a6e810f",
+  "staged_copy": "_src/cem/VT/runs/gate/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/VT/runs/no_harvest/run.log": {
+  "host": "cardinal",
+  "md5": "0a467eade0da85c19ea2b5d0f51e4878",
+  "staged_copy": "_src/cem/VT/runs/no_harvest/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/VT/runs/no_harvest/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "529d7337d93136b53fd52810844f5b95",
+  "staged_copy": "_src/cem/VT/runs/no_harvest/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/VT/runs/h2pct/run.log": {
+  "host": "cardinal",
+  "md5": "e50ff161d653354cc7bdcabe9690e64d",
+  "staged_copy": "_src/cem/VT/runs/h2pct/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/VT/runs/h2pct/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "a477839309b6d1c052319332eaa97cdf",
+  "staged_copy": "_src/cem/VT/runs/h2pct/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MI/runs/gate/run.log": {
+  "host": "cardinal",
+  "md5": "cd28759f8f78f948db29273e1cbf623c",
+  "staged_copy": "_src/cem/MI/runs/gate/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MI/runs/gate/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "0441d7a5de00f802ec9df3d0b5f3f6af",
+  "staged_copy": "_src/cem/MI/runs/gate/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MI/runs/no_harvest/run.log": {
+  "host": "cardinal",
+  "md5": "9de16067d13f7201372bc5e42af23dff",
+  "staged_copy": "_src/cem/MI/runs/no_harvest/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MI/runs/no_harvest/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "8381084abb6e28cad4f108bef31a4238",
+  "staged_copy": "_src/cem/MI/runs/no_harvest/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MI/runs/h2pct/run.log": {
+  "host": "cardinal",
+  "md5": "8a52f7dc8ce6f29233e2c73bdd77ea49",
+  "staged_copy": "_src/cem/MI/runs/h2pct/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MI/runs/h2pct/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "7388f4a12980b974726e115252567a68",
+  "staged_copy": "_src/cem/MI/runs/h2pct/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/WI/runs/gate/run.log": {
+  "host": "cardinal",
+  "md5": "b947cd6bb8e6e64cdf67ab4e84147bbf",
+  "staged_copy": "_src/cem/WI/runs/gate/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/WI/runs/gate/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "385d093507d038c11716776ae0b528a3",
+  "staged_copy": "_src/cem/WI/runs/gate/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/WI/runs/no_harvest/run.log": {
+  "host": "cardinal",
+  "md5": "444a0ddff25e74cdbed981fe9554eccd",
+  "staged_copy": "_src/cem/WI/runs/no_harvest/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/WI/runs/no_harvest/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "f8531a1ed34830e359bd4384ad443754",
+  "staged_copy": "_src/cem/WI/runs/no_harvest/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/WI/runs/h2pct/run.log": {
+  "host": "cardinal",
+  "md5": "f956f32663b616fbe45da48ffc14675a",
+  "staged_copy": "_src/cem/WI/runs/h2pct/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/WI/runs/h2pct/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "0ccbbdc5220d7cfeaf3d843f49ffc94d",
+  "staged_copy": "_src/cem/WI/runs/h2pct/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MN/runs/gate/run.log": {
+  "host": "cardinal",
+  "md5": "98d5a960c7b9721f487ada029dfd51b0",
+  "staged_copy": "_src/cem/MN/runs/gate/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MN/runs/gate/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "c428f9e6dfe15ab6ecf6d0ecd7a68df6",
+  "staged_copy": "_src/cem/MN/runs/gate/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MN/runs/no_harvest/run.log": {
+  "host": "cardinal",
+  "md5": "b0a0c9468a729e304eb8238be234d4c1",
+  "staged_copy": "_src/cem/MN/runs/no_harvest/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MN/runs/no_harvest/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "ef2cbe94cdd0c8cbc2a5eb8666e5be26",
+  "staged_copy": "_src/cem/MN/runs/no_harvest/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MN/runs/h2pct/run.log": {
+  "host": "cardinal",
+  "md5": "5177da38582dbe4164e26c209b756c15",
+  "staged_copy": "_src/cem/MN/runs/h2pct/runlog_extract.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/MN/runs/h2pct/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "0343ea97c0706b7bd0ec6a7bb3a3f824",
+  "staged_copy": "_src/cem/MN/runs/h2pct/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/cem/ME/runs/h2pct/R/03_harvest_choice.R": {
+  "host": "cardinal",
+  "md5": "eebe1b625676118a0bf79a3050ff959d",
+  "staged_copy": "_src/cem/ME/runs/h2pct/R/03_harvest_choice.R"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/ME/build_summary.csv": {
+  "host": "firebreather",
+  "md5": "693947b8a88e6bdb77f052cdc483001b",
+  "staged_copy": "_src/landis_tgz/ME/build_summary.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/ME/biomass_succession.txt": {
+  "host": "firebreather",
+  "md5": "e9a724e63e4397b28b15d0d3f20e6f9a",
+  "staged_copy": "_src/landis_tgz/ME/biomass_succession.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/ME/climate-generator.txt": {
+  "host": "firebreather",
+  "md5": "dedebf8b76be77b64ea32595f686be0d",
+  "staged_copy": "_src/landis_tgz/ME/climate-generator.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/ME/RUN_SPEC.txt": {
+  "host": "firebreather",
+  "md5": "e5ee872f6a81819f10403dc9414fb310",
+  "staged_copy": "_src/landis_tgz/ME/RUN_SPEC.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/ME/SppEcoregionData_fia.csv": {
+  "host": "firebreather",
+  "md5": "b73361188430fe67dce53bbdf9957df9",
+  "staged_copy": "_src/landis_tgz/ME/SppEcoregionData_fia.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/ME/SpeciesData.csv": {
+  "host": "firebreather",
+  "md5": "727bf0737ff01fdd3ec0d9ea42f5393e",
+  "staged_copy": "_src/landis_tgz/ME/SpeciesData.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/NH/build_summary.csv": {
+  "host": "firebreather",
+  "md5": "a4d7ea3949e8f7ea801e46483bc0e27d",
+  "staged_copy": "_src/landis_tgz/NH/build_summary.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/NH/biomass_succession.txt": {
+  "host": "firebreather",
+  "md5": "e16d6343d3f35c2030c558d6f115f1ff",
+  "staged_copy": "_src/landis_tgz/NH/biomass_succession.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/NH/climate-generator.txt": {
+  "host": "firebreather",
+  "md5": "dedebf8b76be77b64ea32595f686be0d",
+  "staged_copy": "_src/landis_tgz/NH/climate-generator.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/NH/RUN_SPEC.txt": {
+  "host": "firebreather",
+  "md5": "cebf1f3fa783af3e405c73589ae2de63",
+  "staged_copy": "_src/landis_tgz/NH/RUN_SPEC.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/NH/SppEcoregionData_fia.csv": {
+  "host": "firebreather",
+  "md5": "be9147fbb33b6728873d27d3bfa555f4",
+  "staged_copy": "_src/landis_tgz/NH/SppEcoregionData_fia.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/NH/SpeciesData.csv": {
+  "host": "firebreather",
+  "md5": "727bf0737ff01fdd3ec0d9ea42f5393e",
+  "staged_copy": "_src/landis_tgz/NH/SpeciesData.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/VT/build_summary.csv": {
+  "host": "firebreather",
+  "md5": "df3be8daf691fd7e05c5fec97285f805",
+  "staged_copy": "_src/landis_tgz/VT/build_summary.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/VT/biomass_succession.txt": {
+  "host": "firebreather",
+  "md5": "987b6375bc74b0152ae529edce7cf2fc",
+  "staged_copy": "_src/landis_tgz/VT/biomass_succession.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/VT/climate-generator.txt": {
+  "host": "firebreather",
+  "md5": "dedebf8b76be77b64ea32595f686be0d",
+  "staged_copy": "_src/landis_tgz/VT/climate-generator.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/VT/RUN_SPEC.txt": {
+  "host": "firebreather",
+  "md5": "b711f034386b6453b2aa326d2d274ef1",
+  "staged_copy": "_src/landis_tgz/VT/RUN_SPEC.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/VT/SppEcoregionData_fia.csv": {
+  "host": "firebreather",
+  "md5": "abe21ee1530ceadd4c987c0dbf7cfb43",
+  "staged_copy": "_src/landis_tgz/VT/SppEcoregionData_fia.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/VT/SpeciesData.csv": {
+  "host": "firebreather",
+  "md5": "727bf0737ff01fdd3ec0d9ea42f5393e",
+  "staged_copy": "_src/landis_tgz/VT/SpeciesData.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MI/build_summary.csv": {
+  "host": "firebreather",
+  "md5": "450f69ab963f5e897d8469a207dd0d05",
+  "staged_copy": "_src/landis_tgz/MI/build_summary.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MI/biomass_succession.txt": {
+  "host": "firebreather",
+  "md5": "6f25140e5d03aa1fee80ad9749ef032c",
+  "staged_copy": "_src/landis_tgz/MI/biomass_succession.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MI/climate-generator.txt": {
+  "host": "firebreather",
+  "md5": "dedebf8b76be77b64ea32595f686be0d",
+  "staged_copy": "_src/landis_tgz/MI/climate-generator.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MI/RUN_SPEC.txt": {
+  "host": "firebreather",
+  "md5": "88fef298014bea2e9c310b616fa0f17d",
+  "staged_copy": "_src/landis_tgz/MI/RUN_SPEC.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MI/SppEcoregionData_fia.csv": {
+  "host": "firebreather",
+  "md5": "b8752e12bf80bacdfb319f5808b8c225",
+  "staged_copy": "_src/landis_tgz/MI/SppEcoregionData_fia.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MI/SpeciesData.csv": {
+  "host": "firebreather",
+  "md5": "fefcc7dbbfafab39d12232bac9752833",
+  "staged_copy": "_src/landis_tgz/MI/SpeciesData.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/WI/build_summary.csv": {
+  "host": "firebreather",
+  "md5": "1291cafe221ff3569cd28f1ca263ea3d",
+  "staged_copy": "_src/landis_tgz/WI/build_summary.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/WI/biomass_succession.txt": {
+  "host": "firebreather",
+  "md5": "2feabd35a11f35b38948d40903caa247",
+  "staged_copy": "_src/landis_tgz/WI/biomass_succession.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/WI/climate-generator.txt": {
+  "host": "firebreather",
+  "md5": "dedebf8b76be77b64ea32595f686be0d",
+  "staged_copy": "_src/landis_tgz/WI/climate-generator.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/WI/RUN_SPEC.txt": {
+  "host": "firebreather",
+  "md5": "11ab182e70383d0601f5680b8e2abf44",
+  "staged_copy": "_src/landis_tgz/WI/RUN_SPEC.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/WI/SppEcoregionData_fia.csv": {
+  "host": "firebreather",
+  "md5": "46aa9ec78d3b5b8d6e445ad2c8968fc5",
+  "staged_copy": "_src/landis_tgz/WI/SppEcoregionData_fia.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/WI/SpeciesData.csv": {
+  "host": "firebreather",
+  "md5": "fefcc7dbbfafab39d12232bac9752833",
+  "staged_copy": "_src/landis_tgz/WI/SpeciesData.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MN/build_summary.csv": {
+  "host": "firebreather",
+  "md5": "1bca19ca3cc8593bbcd200aa1b1afe88",
+  "staged_copy": "_src/landis_tgz/MN/build_summary.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MN/biomass_succession.txt": {
+  "host": "firebreather",
+  "md5": "85a92b25a738de7672336b62516286e8",
+  "staged_copy": "_src/landis_tgz/MN/biomass_succession.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MN/climate-generator.txt": {
+  "host": "firebreather",
+  "md5": "dedebf8b76be77b64ea32595f686be0d",
+  "staged_copy": "_src/landis_tgz/MN/climate-generator.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MN/RUN_SPEC.txt": {
+  "host": "firebreather",
+  "md5": "b8ec4dd59a5480d7fee74d6116d5dde4",
+  "staged_copy": "_src/landis_tgz/MN/RUN_SPEC.txt"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MN/SppEcoregionData_fia.csv": {
+  "host": "firebreather",
+  "md5": "fb295178181728b699893d875d468966",
+  "staged_copy": "_src/landis_tgz/MN/SppEcoregionData_fia.csv"
+ },
+ "/home/aaron/jobs/ncasi_rc_landis_sw/ncasi_rc_landis_inputs.tgz!/MN/SpeciesData.csv": {
+  "host": "firebreather",
+  "md5": "fefcc7dbbfafab39d12232bac9752833",
+  "staged_copy": "_src/landis_tgz/MN/SpeciesData.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/scenarios/runs/no_harvest/scenario.txt": {
+  "host": "cardinal",
+  "md5": "292f7151ce5b66ebbd4e2d53db50fec8",
+  "staged_copy": "_src/ld_me/scenarios/runs/no_harvest/scenario.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/scenarios/runs/no_harvest/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "4716bb2f1053073bab0e023d0949790e",
+  "staged_copy": "_src/ld_me/scenarios/runs/no_harvest/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/scenarios/runs/h2pct/scenario.txt": {
+  "host": "cardinal",
+  "md5": "b1f8d2f22061b4ab4b3074522010a5bb",
+  "staged_copy": "_src/ld_me/scenarios/runs/h2pct/scenario.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/scenarios/runs/h2pct/RUN_SPEC.txt": {
+  "host": "cardinal",
+  "md5": "dbc28e221d99d6b266938b13f285a3ec",
+  "staged_copy": "_src/ld_me/scenarios/runs/h2pct/RUN_SPEC.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/scenarios/runs/h2pct/biomass-harvest.txt": {
+  "host": "cardinal",
+  "md5": "be17d9dd900c668de24f18624ffbd74b",
+  "staged_copy": "_src/ld_me/scenarios/runs/h2pct/biomass-harvest.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/scenarios/runs/h2pct/biomass_succession.txt": {
+  "host": "cardinal",
+  "md5": "8e343422ef69c48c0205ceaa10844ff8",
+  "staged_copy": "_src/ld_me/scenarios/runs/h2pct/biomass_succession.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/build/calibration.json": {
+  "host": "cardinal",
+  "md5": "cca9c0f6eb10a0fd9bb59501c8971dee",
+  "staged_copy": "_src/ld_me/build/calibration.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_me_ld/engines/landis/engine_meta.json": {
+  "host": "cardinal",
+  "md5": "c66e7a36e18c8f579827a4b9752fb26b",
+  "staged_copy": "_src/ld_me/engine_meta.json"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/ycx_ME_hybrid_fits.csv": {
+  "host": "cardinal",
+  "md5": "baca397170a4958653759a112c55b9e6",
+  "staged_copy": "_src/fc/ycx_ME_hybrid_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/fia_curves_fix_ME/yc_nohv.csv": {
+  "host": "cardinal",
+  "md5": "bbf5382da959bea8b3dcd928d283290e",
+  "staged_copy": "_src/out/fia_curves_fix_ME/yc_nohv.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_fc_me/aoi/aoi_ext.json": {
+  "host": "cardinal",
+  "md5": "3c014173e2cfdfb0efddaf58c193df43",
+  "staged_copy": "_src/runs/trkB_fc_me/aoi/aoi_ext.json"
+ },
+ "/users/PUOM0008/crsfaaron/zenodo_staging/perseus-yield-curves/zenodo_upload/fia_mgmt_shares_bystate.csv": {
+  "host": "cardinal",
+  "md5": "0e993d1685c94c92621f975f0866211e",
+  "staged_copy": "_src/fc/fia_mgmt_shares_bystate.csv"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/config/csi_states_ext.csv": {
+  "host": "cardinal",
+  "md5": "df72a9650650686644940a94d83643f0",
+  "staged_copy": "_src/fc/config/csi_states_ext.csv"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/ycx_NH_hybrid_fits.csv": {
+  "host": "cardinal",
+  "md5": "1827883266239e471f47ff2b7fe599bc",
+  "staged_copy": "_src/fc/ycx_NH_hybrid_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/fia_curves_fix_NH/yc_nohv.csv": {
+  "host": "cardinal",
+  "md5": "9cdc14d9366ba6eb6db16edc3ba270da",
+  "staged_copy": "_src/out/fia_curves_fix_NH/yc_nohv.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_fc_nh/aoi/aoi_ext.json": {
+  "host": "cardinal",
+  "md5": "5f2e84f8aff408a3911d6dcf9c54f5d6",
+  "staged_copy": "_src/runs/trkB_fc_nh/aoi/aoi_ext.json"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/ycx_VT_hybrid_fits.csv": {
+  "host": "cardinal",
+  "md5": "333ea65eb7f10856a0f0801d943f4ed6",
+  "staged_copy": "_src/fc/ycx_VT_hybrid_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/fia_curves_fix_VT/yc_nohv.csv": {
+  "host": "cardinal",
+  "md5": "daab2d908e14137f47db69da0529a5b1",
+  "staged_copy": "_src/out/fia_curves_fix_VT/yc_nohv.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_fc_vt/aoi/aoi_ext.json": {
+  "host": "cardinal",
+  "md5": "838f9ae9b3f0b026dece36f359955fc4",
+  "staged_copy": "_src/runs/trkB_fc_vt/aoi/aoi_ext.json"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/ycx_MI_hybrid_fits.csv": {
+  "host": "cardinal",
+  "md5": "bf15eacef96a87f813b209957d1c3d75",
+  "staged_copy": "_src/fc/ycx_MI_hybrid_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/fia_curves_fix_MI/yc_nohv.csv": {
+  "host": "cardinal",
+  "md5": "d3aa8ef223230f36cca2ceb1fc387747",
+  "staged_copy": "_src/out/fia_curves_fix_MI/yc_nohv.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_fc_mi/aoi/aoi_ext.json": {
+  "host": "cardinal",
+  "md5": "39a0e53232bffab1c9034b6b0438b659",
+  "staged_copy": "_src/runs/trkB_fc_mi/aoi/aoi_ext.json"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/ycx_WI_hybrid_fits.csv": {
+  "host": "cardinal",
+  "md5": "bc9aea1ffbacf61c298a7b777109e9a0",
+  "staged_copy": "_src/fc/ycx_WI_hybrid_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/fia_curves_fix_WI/yc_nohv.csv": {
+  "host": "cardinal",
+  "md5": "945e24024179d60725ad574c7e03415c",
+  "staged_copy": "_src/out/fia_curves_fix_WI/yc_nohv.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_fc_wi/aoi/aoi_ext.json": {
+  "host": "cardinal",
+  "md5": "f91f9b8764c50417083142e4f6c85880",
+  "staged_copy": "_src/runs/trkB_fc_wi/aoi/aoi_ext.json"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/ycx_MN_hybrid_fits.csv": {
+  "host": "cardinal",
+  "md5": "afbc2801ec9d971fda4e9c9e9aae256d",
+  "staged_copy": "_src/fc/ycx_MN_hybrid_fits.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/out/fia_curves_fix_MN/yc_nohv.csv": {
+  "host": "cardinal",
+  "md5": "4d1ca603331c6961fbbbc2ec1ac2eb09",
+  "staged_copy": "_src/out/fia_curves_fix_MN/yc_nohv.csv"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/runs/trkB_fc_mn/aoi/aoi_ext.json": {
+  "host": "cardinal",
+  "md5": "421fe658a5b0a670d26e821846112d10",
+  "staged_copy": "_src/runs/trkB_fc_mn/aoi/aoi_ext.json"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/fia_curves/yc_project.R": {
+  "host": "cardinal",
+  "md5": "ffbff1302a40a5d390bdddb9fc2b9c55",
+  "staged_copy": "_src/repo/engines/fia_curves/yc_project.R"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/engines/fia_curves/engine.yaml": {
+  "host": "cardinal",
+  "md5": "2d9e677663c692ef265d30fa74ba8e45",
+  "staged_copy": "_src/repo/engines/fia_curves/engine.yaml"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/config/scenarios/trkB_nohv_only_2026-12-09.yml": {
+  "host": "cardinal",
+  "md5": "2f897c8dd28fdd5799be2c2e98b88743",
+  "staged_copy": "_src/repo/config/scenarios/trkB_nohv_only_2026-12-09.yml"
+ },
+ "/users/PUOM0008/crsfaaron/yield_curves_conus/config/ycx_beta.txt": {
+  "host": "cardinal",
+  "md5": "8732bafa7239f928dd100b3e59c2ef51",
+  "staged_copy": "_src/fc/config/ycx_beta.txt"
+ },
+ "/fs/scratch/PUOM0008/crsfaaron/mmframe/trackB_20261208/repo/config/scenarios/h2pct_scenarios_2026-12-08.yml": {
+  "host": "cardinal",
+  "md5": "399d0afb474eb65163d4c31d8e576ab0",
+  "staged_copy": "_src/repo/config/scenarios/h2pct_scenarios_2026-12-08.yml"
+ }
+}
