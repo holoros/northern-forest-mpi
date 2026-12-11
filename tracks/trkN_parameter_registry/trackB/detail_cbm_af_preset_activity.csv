@@ -1,0 +1,237 @@
+state,kind,owner,system,ftg,a,b,note
+MI,target_tC_per_yr,FED,thinning,,11840,,merchantable C target per year
+MI,target_tC_per_yr,FED,clearcut,,80556,,merchantable C target per year
+MI,target_tC_per_yr,FED,group,,3721,,merchantable C target per year
+MI,target_tC_per_yr,FED,sts,,55466,,merchantable C target per year
+MI,target_tC_per_yr,FED,shelterwood,,4644,,merchantable C target per year
+MI,target_tC_per_yr,SC,thinning,,37350,,merchantable C target per year
+MI,target_tC_per_yr,SC,clearcut,,264516,,merchantable C target per year
+MI,target_tC_per_yr,SC,group,,10715,,merchantable C target per year
+MI,target_tC_per_yr,SC,sts,,82690,,merchantable C target per year
+MI,target_tC_per_yr,SC,shelterwood,,14676,,merchantable C target per year
+MI,target_tC_per_yr,PRI,thinning,,72514,,merchantable C target per year
+MI,target_tC_per_yr,PRI,clearcut,,744469,,merchantable C target per year
+MI,target_tC_per_yr,PRI,group,,59974,,merchantable C target per year
+MI,target_tC_per_yr,PRI,sts,,606885,,merchantable C target per year
+MI,target_tC_per_yr,PRI,shelterwood,,72318,,merchantable C target per year
+MI,system_matrix,,clearcut,,0.97,reset,97% clear-cut
+MI,system_matrix,,thinning,,0.25,partial,25% commercial thinning
+MI,system_matrix,,group,,0.30,partial,30% commercial thinning
+MI,system_matrix,,sts,,0.30,partial,30% commercial thinning
+MI,system_matrix,,shelterwood,,0.70,split,70% commercial thinning
+MI,age_window_by_ft,,thinning,101,20,40,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,101,40,100,FIA forest type code; age window
+MI,age_window_by_ft,,thinning,102,20,70,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,102,80,150,FIA forest type code; age window
+MI,age_window_by_ft,,thinning,103,40,70,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,103,80,120,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,105,80,200,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,121,60,115,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,122,50,80,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,126,60,100,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,127,105,250,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,171,80,135,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,503,80,100,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,505,130,160,FIA forest type code; age window
+MI,age_window_by_ft,,group,505,80,200,FIA forest type code; age window
+MI,age_window_by_ft,,shelterwood,505,80,165,FIA forest type code; age window
+MI,age_window_by_ft,,thinning,505,70,85,FIA forest type code; age window
+MI,age_window_by_ft,,sts,505,90,190,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,515,80,95,FIA forest type code; age window
+MI,age_window_by_ft,,shelterwood,515,85,95,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,520,70,120,FIA forest type code; age window
+MI,age_window_by_ft,,shelterwood,520,70,120,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,701,90,170,FIA forest type code; age window
+MI,age_window_by_ft,,group,701,90,170,FIA forest type code; age window
+MI,age_window_by_ft,,shelterwood,701,90,170,FIA forest type code; age window
+MI,age_window_by_ft,,thinning,701,60,70,FIA forest type code; age window
+MI,age_window_by_ft,,sts,701,90,170,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,801,100,170,FIA forest type code; age window
+MI,age_window_by_ft,,group,801,100,220,FIA forest type code; age window
+MI,age_window_by_ft,,shelterwood,801,100,170,FIA forest type code; age window
+MI,age_window_by_ft,,thinning,801,70,80,FIA forest type code; age window
+MI,age_window_by_ft,,sts,801,90,210,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,901,40,170,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,902,40,90,FIA forest type code; age window
+MI,age_window_by_ft,,clearcut,999,40,60,FIA forest type code; age window
+MI,natural_disturbance_ac_per_yr,,Generic 20% mortality,,1450.5,,fire low p.23
+MI,natural_disturbance_ac_per_yr,,Generic 50% mortality,,3790.6,,fire medium p.23
+MI,natural_disturbance_ac_per_yr,,Wildfire,,161.0,,fire high p.23
+MI,natural_disturbance_ac_per_yr,,Generic 10% mortality,,3061.6,,abiotic low p.23
+MI,natural_disturbance_ac_per_yr,,Generic 50% mortality,,9943.5,,abiotic high p.23
+MI,natural_disturbance_ac_per_yr,,Generic 5% mortality,,27871.0,,mortality low p.23
+MI,natural_disturbance_ac_per_yr,,Generic 30% mortality,,51472.0,,mortality moderate p.23
+MI,natural_disturbance_ac_per_yr,,Generic 75% mortality,,14114.6,,mortality high p.23
+MI,natural_disturbance_ac_per_yr,,Generic 5% mortality,,110955.1,,defoliator light p.23
+MI,natural_disturbance_ac_per_yr,,Generic 10% mortality,,84779.3,,defoliator moderate p.23
+MI,natural_disturbance_ac_per_yr,,Generic 20% mortality,,129495.4,,defoliator high p.23
+MI,land_use_change,,,,"unit: ac, gain: 40535.1, loss: 37048.5",,acres per yr gain and loss
+MN,target_tC_per_yr,FED,clearcut,,8451,,merchantable C target per year
+MN,target_tC_per_yr,FED,thinning,,2730,,merchantable C target per year
+MN,target_tC_per_yr,FED,uneven,,1846,,merchantable C target per year
+MN,target_tC_per_yr,ST,clearcut,,31241,,merchantable C target per year
+MN,target_tC_per_yr,ST,thinning,,7250,,merchantable C target per year
+MN,target_tC_per_yr,ST,uneven,,5829,,merchantable C target per year
+MN,target_tC_per_yr,CTY,clearcut,,23784,,merchantable C target per year
+MN,target_tC_per_yr,CTY,thinning,,4559,,merchantable C target per year
+MN,target_tC_per_yr,CTY,uneven,,3966,,merchantable C target per year
+MN,target_tC_per_yr,PRI,clearcut,,85866,,merchantable C target per year
+MN,target_tC_per_yr,PRI,thinning,,20789,,merchantable C target per year
+MN,target_tC_per_yr,PRI,uneven,,13939,,merchantable C target per year
+MN,system_matrix,,clearcut,,0.97,reset,97% clear-cut
+MN,system_matrix,,thinning,,0.25,partial,25% commercial thinning
+MN,system_matrix,,uneven,,0.35,partial,35% commercial thinning
+MN,age_window_by_ft,,thinning,101,45,145,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,101,40,50,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,102,20,100,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,102,65,260,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,102,30,160,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,103,30,90,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,103,60,230,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,103,30,240,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,121,40,50,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,121,50,140,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,122,20,65,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,122,45,135,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,122,55,150,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,125,105,225,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,126,75,85,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,126,80,220,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,127,85,95,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,127,65,290,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,127,240,290,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,171,95,105,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,381,70,80,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,503,40,50,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,503,75,170,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,504,40,80,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,504,115,170,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,504,65,185,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,512,40,160,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,516,60,80,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,516,80,220,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,516,60,280,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,701,25,70,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,701,50,150,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,701,50,260,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,709,75,140,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,801,65,75,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,801,130,190,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,801,40,190,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,901,40,50,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,901,45,145,FIA forest type code; age window
+MN,age_window_by_ft,,uneven,901,35,155,FIA forest type code; age window
+MN,age_window_by_ft,,thinning,902,40,50,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,902,55,170,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,903,40,125,FIA forest type code; age window
+MN,age_window_by_ft,,clearcut,999,105,225,FIA forest type code; age window
+MN,natural_disturbance_ac_per_yr,,Generic 20% mortality,,7888,,fire low p.21
+MN,natural_disturbance_ac_per_yr,,Generic 50% mortality,,1502,,fire medium p.21
+MN,natural_disturbance_ac_per_yr,,Wildfire,,949,,fire high p.21
+MN,natural_disturbance_ac_per_yr,,Generic 10% mortality,,79803,,animal p.21
+MN,natural_disturbance_ac_per_yr,,Generic 10% mortality,,50822,,abiotic light p.21
+MN,natural_disturbance_ac_per_yr,,Generic 50% mortality,,39835,,abiotic severe p.21
+MN,natural_disturbance_ac_per_yr,,Generic 5% mortality,,9392,,defoliator light p.21
+MN,natural_disturbance_ac_per_yr,,Generic 10% mortality,,41417,,defoliator moderate p.21
+MN,natural_disturbance_ac_per_yr,,Generic 20% mortality,,7999,,defoliator severe p.21
+MN,natural_disturbance_ac_per_yr,,Generic 5% mortality,,14619,,mortality light p.21
+MN,natural_disturbance_ac_per_yr,,Generic 30% mortality,,5291,,mortality moderate p.21
+MN,natural_disturbance_ac_per_yr,,Generic 75% mortality,,3934,,mortality severe p.21
+MN,land_use_change,,,,"unit: ac, gain: 41758, loss: 28808",,acres per yr gain and loss
+WI,target_tC_per_yr,FED,clearcut,,26789,,merchantable C target per year
+WI,target_tC_per_yr,FED,sts,,3516,,merchantable C target per year
+WI,target_tC_per_yr,PRI,thinning,,238229,,merchantable C target per year
+WI,system_matrix,,clearcut,,0.97,reset,97% clear-cut
+WI,system_matrix,,overstory,,0.97,reset,97% clear-cut
+WI,system_matrix,,coppice,,0.97,reset,97% clear-cut
+WI,system_matrix,,shelterwood,,0.50,split,50% commercial thinning
+WI,system_matrix,,thinning,,0.30,partial,30% commercial thinning
+WI,system_matrix,,sts,,0.25,partial,25% commercial thinning
+WI,age_window_by_ft,,thinning,101,35,45,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,101,70,160,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,102,20,45,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,102,45,160,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,103,40,80,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,103,120,220,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,105,175,270,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,121,25,45,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,121,75,155,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,122,35,45,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,122,70,115,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,125,20,45,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,125,110,160,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,126,120,200,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,127,30,130,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,127,170,210,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,401,30,60,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,401,100,150,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,409,35,45,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,409,65,150,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,503,35,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,503,60,105,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,503,90,170,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,504,20,80,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,504,95,115,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,504,150,190,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,505,30,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,505,80,155,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,505,100,190,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,509,50,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,509,70,105,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,509,130,175,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,512,35,45,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,512,40,160,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,513,40,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,515,55,80,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,515,60,125,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,516,40,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,516,60,100,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,516,95,145,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,517,60,100,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,517,80,115,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,519,40,60,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,519,60,100,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,519,80,165,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,520,20,60,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,520,90,105,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,520,110,150,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,701,55,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,701,65,100,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,701,120,200,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,703,70,150,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,705,20,45,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,706,35,45,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,706,80,85,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,706,115,190,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,708,35,45,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,708,75,85,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,708,95,160,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,709,105,165,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,801,55,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,801,85,95,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,801,155,210,FIA forest type code; age window
+WI,age_window_by_ft,,sts,801,100,120,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,802,40,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,802,60,90,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,802,90,160,FIA forest type code; age window
+WI,age_window_by_ft,,sts,802,80,120,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,805,55,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,805,75,95,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,805,100,160,FIA forest type code; age window
+WI,age_window_by_ft,,sts,805,80,120,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,809,55,65,FIA forest type code; age window
+WI,age_window_by_ft,,shelterwood,809,60,90,FIA forest type code; age window
+WI,age_window_by_ft,,overstory,809,100,135,FIA forest type code; age window
+WI,age_window_by_ft,,sts,809,80,120,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,901,30,40,FIA forest type code; age window
+WI,age_window_by_ft,,coppice,901,30,160,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,902,50,65,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,902,60,145,FIA forest type code; age window
+WI,age_window_by_ft,,thinning,962,40,110,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,962,40,110,FIA forest type code; age window
+WI,age_window_by_ft,,clearcut,999,20,80,FIA forest type code; age window
+WI,natural_disturbance_ac_per_yr,,Wildfire,,3161,,wildfire p.20
+WI,natural_disturbance_ac_per_yr,,Generic 20% mortality,,34560,,abiotic wind/animal p.20
+WI,natural_disturbance_ac_per_yr,,Generic 10% mortality,,57451,,insect/disease defoliation p.20
+WI,natural_disturbance_ac_per_yr,,Generic 30% mortality,,81378,,insect mortality p.20
+WI,land_use_change,,,,"unit: ac, gain: 47778, loss: 51712",,acres per yr gain and loss

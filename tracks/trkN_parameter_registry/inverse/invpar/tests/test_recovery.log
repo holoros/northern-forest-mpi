@@ -1,0 +1,84 @@
+[PASS] surrogate adapter validates
+[PASS] template adapter validates structurally
+[PASS] template run() refuses to run (not implemented)
+[PASS] validate_adapter rejects default outside bounds
+[PASS] pack with a coordinate column is rejected
+[PASS] pack with a plot identifier column is rejected
+[PASS] slope of obs on pred is 1 when pred equals obs
+[PASS] slope of obs on pred is 2 when obs = 2 * pred
+
+---  ME  ---
+invpar fit: Surrogate Chapman-Richards (test only) 0.1.0 state ME 
+clusters: 300  plots: 4243 
+loss default 3045.99, optimum 3.09; held-out improvement 3505.99
+# A tibble: 5 × 6
+  parameter default  fitted   lower   upper flat 
+  <chr>       <dbl>   <dbl>   <dbl>   <dbl> <lgl>
+1 k            0.05  0.0787  0.0755  0.0821 FALSE
+2 bmax        60    52.0    50.7    53.8    FALSE
+3 mu           0.02  0.0119  0.0115  0.0123 FALSE
+4 ig           0.4   0.237   0.227   0.245  FALSE
+5 phantom      1     1.000   1.000   1      TRUE 
+[INFO] ME k: true 0.08, bootstrap 95% interval [0.07546, 0.08212], inside
+[INFO] ME bmax: true 50, bootstrap 95% interval [50.72, 53.77], OUTSIDE
+[INFO] ME mu: true 0.012, bootstrap 95% interval [0.01152, 0.01231], inside
+[INFO] ME ig: true 0.25, bootstrap 95% interval [0.2274, 0.2454], OUTSIDE
+[PASS] ME: unidentifiable parameter phantom flagged flat
+[PASS] ME: identifiable parameters not flagged flat
+[PASS] ME: optimum loss below default loss
+[PASS] ME: multistart agreement (>= 2 starts reach the best loss)
+[PASS] ME: held-out improvement positive
+[PASS] ME: bootstrap resamples all converged
+
+---  NH  ---
+invpar fit: Surrogate Chapman-Richards (test only) 0.1.0 state NH 
+clusters: 300  plots: 4198 
+loss default 1422.33, optimum 4.33; held-out improvement 1705.92
+# A tibble: 5 × 6
+  parameter default  fitted   lower   upper flat 
+  <chr>       <dbl>   <dbl>   <dbl>   <dbl> <lgl>
+1 k            0.05  0.0655  0.0628  0.0682 FALSE
+2 bmax        60    45.6    44.6    46.7    FALSE
+3 mu           0.02  0.0157  0.0152  0.0162 FALSE
+4 ig           0.4   0.313   0.299   0.328  FALSE
+5 phantom      1     1.00    1       1.00   TRUE 
+[INFO] NH k: true 0.065, bootstrap 95% interval [0.06284, 0.0682], inside
+[INFO] NH bmax: true 46, bootstrap 95% interval [44.62, 46.68], inside
+[INFO] NH mu: true 0.016, bootstrap 95% interval [0.01518, 0.01624], inside
+[INFO] NH ig: true 0.32, bootstrap 95% interval [0.2994, 0.3284], inside
+[PASS] NH: unidentifiable parameter phantom flagged flat
+[PASS] NH: identifiable parameters not flagged flat
+[PASS] NH: optimum loss below default loss
+[PASS] NH: multistart agreement (>= 2 starts reach the best loss)
+[PASS] NH: held-out improvement positive
+[PASS] NH: bootstrap resamples all converged
+
+elapsed fit time: 67.1 s (B = 200, cores = 4)
+[PASS] registry rows have exactly the schema columns in order
+[PASS] calibrated rows: 4 per state
+[PASS] flat parameter emitted as default with no interval
+[PASS] calibrated rows carry default_value, interval, interval_type, n_fit, fit_data, derivation, source_md5
+[PASS] no em dashes in registry text
+[PASS] write_registry appends (10 + 2 rows, one header)
+[PASS] replicate study: all 40 replicate fits completed
+
+replicate study: 20 datasets per state, B = 100, elapsed 365.4 s
+# A tibble: 8 × 4
+  state parameter coverage     n
+  <chr> <chr>        <dbl> <int>
+1 ME    bmax          0.95    20
+2 ME    ig            0.95    20
+3 ME    k             0.95    20
+4 ME    mu            0.95    20
+5 NH    bmax          1       20
+6 NH    ig            0.95    20
+7 NH    k             1       20
+8 NH    mu            0.9     20
+[PASS] pooled 95% interval coverage of true values >= 0.88 (observed 0.956 over 160 intervals)
+[PASS] per parameter coverage >= 0.80 (min observed 0.925)
+[PASS] phantom flagged flat in >= 95% of replicates (observed 1.000)
+[PASS] no identifiable parameter flagged flat in any replicate
+
+31 checks, 0 failed
+ALL PASSED
+exit=0

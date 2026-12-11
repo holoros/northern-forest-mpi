@@ -1,0 +1,59 @@
+state,user_species,default_species
+ME,FT 100,Eastern white pine
+ME,FT 120,Balsam fir
+ME,FT 160,Eastern white pine
+ME,FT 380,Norway spruce
+ME,FT 400,Eastern white pine
+ME,FT 500,Red oak
+ME,FT 700,Red maple
+ME,FT 800,Red maple
+ME,FT 900,Balsam fir
+ME,FT 999,Balsam fir
+NH,FT 100,Eastern white pine
+NH,FT 120,Balsam fir
+NH,FT 160,Red maple
+NH,FT 400,Eastern white pine
+NH,FT 500,Red oak
+NH,FT 700,Red maple
+NH,FT 800,Red maple
+NH,FT 900,Balsam fir
+NH,FT 999,Red maple
+VT,FT 100,Eastern hemlock
+VT,FT 120,Balsam fir
+VT,FT 380,Norway spruce
+VT,FT 400,Eastern white pine
+VT,FT 500,Red oak
+VT,FT 700,Red maple
+VT,FT 800,Sugar maple
+VT,FT 900,White birch
+VT,FT 999,Balsam fir
+MI,FT 100,Red pine
+MI,FT 120,Eastern white-cedar
+MI,FT 200,Douglas-fir and Rocky Mountain Douglas-fir
+MI,FT 260,Engelmann spruce
+MI,FT 380,Scots pine
+MI,FT 400,Eastern white pine
+MI,FT 500,Red maple
+MI,FT 700,Red maple
+MI,FT 800,Sugar maple
+MI,FT 900,Trembling aspen
+MI,FT 999,Jack pine
+WI,FT 100,Red pine
+WI,FT 120,Eastern white-cedar
+WI,FT 260,Engelmann spruce
+WI,FT 380,Scots pine
+WI,FT 400,Eastern white pine
+WI,FT 500,Red maple
+WI,FT 700,Red maple
+WI,FT 800,Sugar maple
+WI,FT 900,Trembling aspen
+WI,FT 999,Red maple
+MN,FT 100,Red pine
+MN,FT 120,Black spruce
+MN,FT 380,Scots pine
+MN,FT 400,Trembling aspen
+MN,FT 500,Bur oak
+MN,FT 700,Balsam fir
+MN,FT 800,Sugar maple
+MN,FT 900,Trembling aspen
+MN,FT 999,Trembling aspen
