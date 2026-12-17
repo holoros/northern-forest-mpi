@@ -4,7 +4,7 @@ parameter_registry.csv is a long format table (one row per model, state, arm, sc
 
 Large parameter sets (curve tables, species by ecoregion tables, per cell fits) sit in detail_*.csv files under trackA and trackB, referenced from the detail_file column. Every row carries source_file and source_md5, and REPORT.md in each track lists every source read.
 
-Build: trackA and trackB rows are concatenated by assemble.py, which checks identical columns, valid status values and no dashes. The inverse parameterization framework is in trackC/invpar (R, base only). Only a surrogate adapter is implemented and tested; adapters for FVS and the other engines are documented templates, not working code.
+Build: trackA and trackB rows are concatenated by assemble.py, which checks identical columns, valid status values and no dashes. The inverse parameterization framework is in inverse/invpar (R, base only; the scripts still carry the original server path trackC/invpar). It is a framework only: it has not been applied to LANDIS-II, FVS or any other scored model, and no calibration in this study came from it. Only a surrogate adapter is implemented and tested; adapters for FVS and the other engines are documented templates, not working code.
 
 Known limits: Chapman-Richards coefficients for CBM with FVS curves are not stored anywhere found (tabulated curves only); Garcia fits are pooled over states; Garcia fold and HCM2 multinomial coefficients were re-extracted on 2026-12-11 and are marked UNVERIFIED.
 

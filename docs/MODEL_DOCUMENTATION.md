@@ -44,13 +44,13 @@ Run through the holoros/fvs-acd engine files with the Maine region code and a 14
 Coarsened exact matching to remeasured FIA donor plots, same location donors excluded. State constants exist for Maine and Minnesota; NH, VT, MI and WI use the Maine fallback. Only 5 to 9% of treated conditions match a partly cut donor, so its harvest response is not interpretable.
 
 ### LANDIS-II
-v8 with Biomass Succession, 270 m cells, 5 yr step. Gross growth is ANPP to year 5, net growth is (B5 - B0)/5, mortality is the difference. Species by ecoregion tables are fitted per state to FIA plots and FIA net growth (partly in sample). No climate tables. Biomass Succession version: not recorded.
+LANDIS-II v8 with Biomass Succession, 270 m cells, 5 yr step. Gross growth is ANPP to year 5, net growth is (B5 - B0)/5, mortality is the difference. Species by ecoregion tables are fitted per state to FIA plots and FIA net growth (partly in sample). The fit is an earlier calibration against FIA, not the inverse parameterization framework in trkN, and its only acceptance test was a 10 year behavioral gate (source off repository). Unverified from this repository: the next three statements come from a 17 December 2026 check against `bmax_vs_fia_p99_formal_20261102.csv` and the s43 climate test, both on OSC Cardinal and not committed here. In New Hampshire, Vermont, Michigan and Wisconsin the calibrated BiomassMax ceilings reach 1.15 to 2.83 times the FIA 99th percentile of stand biomass (maximum ratio; the median is about equal to the percentile), while Maine and Minnesota ceilings are below it (Maine 0.64 to 0.68). Fifty year no harvest runs therefore approach the ceiling almost linearly and are not comparable with the other engines without a caveat. No climate tables are used (an off repository test found them inert in Biomass Succession v7). Biomass Succession is version 7 per the run configuration; the exact extension build is not recorded.
 
 ### CBM-CFS3 with FVS curves
 libcbm 2.10.2 driven by Chapman-Richards volume curves fitted to calibrated FVS projections of FIA conditions, so it is not independent of FVS. Harvest by a level rule or an age reset rule. In the 2.0% scenario Maine and Minnesota needed a clearcut only rerun (tracks/trkG_cbm_clearcut).
 
 ### CBM-CFS3 with Gompertz curves
-The American Forests method (Papa et al. 2023): Gompertz merchantable volume on age by forest type group and productivity class. Lake States runs are a reconstruction of the published configuration. Output horizon is 2006 to 2100.
+The American Forests method (Papa et al. 2023; citation not verified, reference list not assembled): Gompertz merchantable volume on age by forest type group and productivity class. Lake States runs are a reconstruction of the published configuration. Output horizon is 2006 to 2100.
 
 ### FIA yield curves
 Hybrid curve per forest type group, province and owner cell, with a state fallback, fitted to the scored plots (in sample). The scenario file must carry owner_regimes and scale_rcp (tracks/trkH_fia_curves_nohv). Starts at 68% to 79% of the 2024 FIA stock.
@@ -71,4 +71,4 @@ Purpose: each expert runs no harvest in the core model with the original code, f
 
 ## 5. Known gaps
 
-Reference list not assembled; fitting data for default FVS and OSM not recorded; LANDIS-II extension version not recorded; Gompertz no harvest runs record 21 to 35 TgC of removals (unexplained); Wisconsin yield curve carbon and biomass diverge (unexplained).
+Reference list not assembled (the Papa et al. citations in this repository are unverified); fitting data for default FVS and OSM not recorded; LANDIS-II extension version not recorded; Gompertz no harvest runs record 21 to 35 TgC of removals (unexplained); Wisconsin yield curve carbon and biomass diverge (unexplained).
