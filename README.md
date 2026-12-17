@@ -53,7 +53,7 @@ The scripts, pre-registrations and logs use short internal keys. The paper uses 
 | `fia_curves` | FIA yield curves | Empirical biomass yield curves fitted to the same FIA plots (in sample, net growth only) |
 | `E_state` ("state ensemble") | Ensemble | Equal-weight mean of the members available in each state |
 | tier 1 / tier 2 | fully scored / partially scored | Coverage of the pillar weight at least 0.65 / below 0.65 |
-| mirror (AF mirror) | reconstruction | Reconstruction of the published Lake States CBM-CFS3 configurations (Papa et al. 2026a to c, citation unverified) |
+| mirror (AF mirror) | reconstruction | Reconstruction of Lake States CBM-CFS3 configurations after the American Forests method of Papa et al. (2023), which covers Maryland and Pennsylvania; no Lake States publication by Papa et al. was found |
 
 ## Model versions and sources
 

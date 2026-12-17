@@ -12,7 +12,7 @@ ran = f1[f1.MPI.notna()].groupby('model').state.apply(lambda s: ';'.join([x for 
 ens_mem = f1[f1.is_ensemble & f1.MPI.notna()].groupby('model').apply(lambda g: '; '.join(f'{r.state}: {str(r.notes).replace("members ","")}' for r in g.itertuples()), include_groups=False)
 T = [
  dict(model='fvs', full_name='Forest Vegetation Simulator, default state variant (NE in ME, NH, VT; LS in MI, WI, MN)', type='individual-tree empirical (tree-list engine)',
-      spatial_unit='FIA plot tree list', growth_mortality='variant individual-tree equations; pair runner reports survivor growth and mortality per pair (LS large-tree DG: Deo and Froese 2013)',
+      spatial_unit='FIA plot tree list', growth_mortality='variant individual-tree equations; pair runner reports survivor growth and mortality per pair (LS large-tree DG equations; literature source not verified)',
       calibration='default: variant equations, no calibration keywords; fitting data not recorded', key_reference='advanced-forestry-systems/fvs-modern (firebreather builds FVSne ba9d0fa4, FVSls 14d60c05)',
       headline=True, source=f'{S_ES}; {S_PR} item 7; {S_MS} section 1'),
  dict(model='fvs_recal', full_name='FVS default with cross-fitted recalibration', type='individual-tree empirical, post-processed',
@@ -40,7 +40,7 @@ T = [
       growth_mortality='libcbm with growth from FVS-derived curve tables; C5 by curve rule (headline ageq on the multistate basis, B1)', calibration='curve tables from the state SIT and AIDB; FVS curves run on FIA plots (state 2x2 build)',
       key_reference='', headline=True, source=f'{S_ES}; {S_DS}; {S_PR} item 3; {P}/tracks/multistate/tools/ncasi_states/ns_score.py B1'),
  dict(model='cbm_af', full_name='CBM-CFS3 with Gompertz curves (Papa et al. 2023 method)', type='carbon budget model driven by yield curves', spatial_unit='area by stratum (statewide); curve per pair',
-      growth_mortality='Gompertz merchantable volume on age by forest type group and productivity class, Pilli et al. (2013) modification after harvest, Boudewyn conversion to biomass',
+      growth_mortality='Gompertz merchantable volume on age by forest type group and productivity class, Pilli et al. (2013) modification after harvest, Boudewyn et al. (2007) conversion to biomass',
       calibration='Gompertz fits to FIA conditions; state presets (ME, MI, WI, MN only)', key_reference='Papa et al. 2023, Front. For. Glob. Change 6:1259010',
       headline=True, source=f'{S_DS}; {S_ES}'),
  dict(model='fia_curves', full_name='FIA hybrid biomass yield curves (ycx)', type='empirical yield curve', spatial_unit='area by stratum (statewide); curve per pair',
