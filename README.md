@@ -4,6 +4,23 @@ Replication code and state-level results for the Northern Forest multi-model eva
 
 The manuscript is in preparation (target: Forest Ecology and Management). The general area-of-interest workflow that runs the engines lives in a separate repository, [holoros/multimodel-carbon](https://github.com/holoros/multimodel-carbon); this repository holds only the code behind the paper's scores, figures and tables.
 
+## Start here
+
+You do not need to use Git to read this repository. Every link below opens in the browser. The technical report was circulated by email on 10 December 2026; this repository holds the code and aggregate tables behind it.
+
+| If you want | Open |
+|:-|:-|
+| What each model is, its data, assumptions and known gaps | [docs/MODEL_DOCUMENTATION.md](docs/MODEL_DOCUMENTATION.md) |
+| Every parameter of every model, with its source file and status | [tracks/trkN_parameter_registry/registry](tracks/trkN_parameter_registry/registry) (`parameter_registry.csv`, `SCHEMA.md`) |
+| The no harvest and 2.0% per year scenario results | [tracks/trkD_scenarios](tracks/trkD_scenarios) and [tracks/trkM_all_model_trajectories](tracks/trkM_all_model_trajectories) |
+| The four report figures | [tracks/trkK_techreport_figures](tracks/trkK_techreport_figures) |
+| The model performance scorecard and scoring code | [scoring](scoring) and [data](data) |
+| How to run a no harvest scenario in your own model | Section 4 of [docs/MODEL_DOCUMENTATION.md](docs/MODEL_DOCUMENTATION.md) |
+
+## Status of claims
+
+The manuscript is in preparation and has not been submitted. The technical report is a draft. Numbers are meant to trace to aggregate files here or to the parameter registry; items that could not be traced are marked "not recorded" or "unverified" in the documentation rather than filled in. The related repository [holoros/landis2HPC](https://github.com/holoros/landis2HPC) contains unreviewed planning and draft text generated with AI assistance; its `docs/STATUS.md` says which statements there are not reliable. Text in neither repository has been submitted to a journal.
+
 ## Contents
 
 | Folder | What it holds |
@@ -14,8 +31,11 @@ The manuscript is in preparation (target: Forest Ecology and Management). The ge
 | `tracks/trkB_engine_fixes/` | FVS-NE in-engine density-dependent mortality and the CEM removals split |
 | `tracks/trkC_ga_in/` | Georgia and Indiana extension: FVS SN and CS curve tables for CBM-CFS3 with FVS curves (code key `cbm_gated`, whole-plot basis), CEM cut-pair port, LANDIS-II Georgia |
 | `prereg/` | Pre-registrations (frozen by md5 before scoring), the Track C amendment and the logged deviations |
+| `tracks/trkD_scenarios/` to `tracks/trkM_all_model_trajectories/` | Scenario runs (no harvest and 2.0% per year), Garcia stand model and mapping tests, New York extension, CBM clearcut rerun, FIA yield curve no harvest rerun, land value join, AcadianGY 14.3 leave one out, report figures and all model trajectories; each has its own README |
+| `tracks/trkN_parameter_registry/` | Parameter registry (1,604 rows) and the inverse parameterization framework (tested on a surrogate adapter only) |
+| `docs/` | Model documentation and the scenario track notes |
 | `data/` | State-level outputs used for the figures and tables (no plot-level records) |
-| `figures/` | Scripts that draw Figures 1 to 3 from `data/` |
+| `figures/` | Scripts that draw Figures 1 to 3 from `data/` (the technical report has four figures; see `tracks/trkK_techreport_figures`) |
 
 ## Model names in the code and in the paper
 
@@ -33,7 +53,7 @@ The scripts, pre-registrations and logs use short internal keys. The paper uses 
 | `fia_curves` | FIA yield curves | Empirical biomass yield curves fitted to the same FIA plots (in sample, net growth only) |
 | `E_state` ("state ensemble") | Ensemble | Equal-weight mean of the members available in each state |
 | tier 1 / tier 2 | fully scored / partially scored | Coverage of the pillar weight at least 0.65 / below 0.65 |
-| mirror (AF mirror) | reconstruction | Reconstruction of the published Lake States CBM-CFS3 configurations (Papa et al. 2026a to c) |
+| mirror (AF mirror) | reconstruction | Reconstruction of the published Lake States CBM-CFS3 configurations (Papa et al. 2026a to c, citation unverified) |
 
 ## Model versions and sources
 

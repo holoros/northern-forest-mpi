@@ -1,6 +1,8 @@
 # invpar
 
-Generalized inverse parameterization: calibrate any growth or carbon engine to FIA remeasurement
+**Status:** framework only. Only the surrogate adapter is implemented and tested. Adapters for FVS, LANDIS-II and the other engines are templates, and no scored model in this study was calibrated with it.
+
+Generalized inverse parameterization design: calibrates the surrogate adapter now; other engines need an adapter written. Calibrate an engine to FIA remeasurement
 targets (gross growth, mortality, net growth, ingrowth per unit area per year) for any state,
 and write the result as parameter registry rows.
 
