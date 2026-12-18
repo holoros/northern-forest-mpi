@@ -1,0 +1,10 @@
+engine,scenario,year,ag_live_TgC,removed_cum_TgC_2026_to_2075,mean_area_ha_yr_2026_2075
+cbm_af,bau,2025,323.32,,174542
+cbm_af,bau,2050,302.62,,
+cbm_af,bau,2075,297.73,250.64,
+cbm_af,no_harvest,2025,323.11,,0
+cbm_af,no_harvest,2050,410.23,,
+cbm_af,no_harvest,2075,449.37,0.00,
+cbm_af,harvest_2pct,2025,323.57,,142077
+cbm_af,harvest_2pct,2050,327.88,,
+cbm_af,harvest_2pct,2075,332.60,201.44,
