@@ -1,0 +1,13 @@
+state,scenario,agb_2025_Tg,agb_2075_uncapped_Tg,agb_2075_capped_Tg,change_uncapped_pct,change_capped_pct,note
+NH,noharv,315.106,579.545,502.672,83.9,59.5,
+NH,h2pct,315.106,544.751,475.177,72.9,50.8,
+VT,noharv,294.165,516.734,516.734,75.7,75.7,cap not binding
+VT,h2pct,294.165,484.338,484.338,64.6,64.6,cap not binding
+MI,noharv,1054.063,1949.755,1817.923,85.0,72.5,
+MI,h2pct,1054.063,1858.421,1734.626,76.3,64.6,
+WI,noharv,815.657,1652.122,1541.425,102.6,89.0,
+WI,h2pct,815.657,1583.586,1478.210,94.1,81.2,
+MN,noharv,634.051,709.062,709.2,11.8,11.8,"demonstration only, failed Track B gate; 6 of 168 BiomassMax rows were capped; totals differ from the uncapped run by 0.12 Tg at most"
+MN,h2pct,634.051,683.031,683.0,7.7,7.7,"demonstration only, failed Track B gate; 6 of 168 BiomassMax rows were capped; totals differ from the uncapped run by 0.12 Tg at most"
+ME,noharv,763.6,,823.9,,7.9,"added 18 Dec 2026, outside the Track B gate set; BiomassMax below FIA p99 so no row capped (0 of 45); no separate uncapped run"
+ME,h2pct,763.6,,767.2,,0.5,as ME noharv; harvest species list regenerated from the ME species file

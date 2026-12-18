@@ -1,0 +1,65 @@
+{
+ "target_ha_yr": 141816.04345475393,
+ "forest_area_ha": 7090802.172737697,
+ "window": "2026-2075",
+ "frozen_bau_mean_area_ha_yr": 174542.2507776838,
+ "iterations": [
+  {
+   "it": 0,
+   "k": 0.8125026623805054,
+   "mean_area_ha_yr": 159088.8833978257,
+   "share": 0.022435950055056022,
+   "mean_removed_tC_yr": 4489433.672509373,
+   "dir": "/fs/scratch/PUOM0008/crsfaaron/mmframe/h2pct_20261218/out_cbm_af/calib/it0"
+  },
+  {
+   "it": 1,
+   "k": 0.6029294720948191,
+   "mean_area_ha_yr": 117336.62502350967,
+   "share": 0.016547722269652183,
+   "mean_removed_tC_yr": 3395488.9386769426,
+   "dir": "/fs/scratch/PUOM0008/crsfaaron/mmframe/h2pct_20261218/out_cbm_af/calib/it1"
+  },
+  {
+   "it": 2,
+   "k": 0.725802581639714,
+   "mean_area_ha_yr": 143998.69079483312,
+   "share": 0.02030781388154797,
+   "mean_removed_tC_yr": 4072670.919448113,
+   "dir": "/fs/scratch/PUOM0008/crsfaaron/mmframe/h2pct_20261218/out_cbm_af/calib/it2"
+  },
+  {
+   "it": 3,
+   "k": 0.7157437711928553,
+   "mean_area_ha_yr": 142545.44965852136,
+   "share": 0.020102866528496847,
+   "mean_removed_tC_yr": 4052341.408774879,
+   "dir": "/fs/scratch/PUOM0008/crsfaaron/mmframe/h2pct_20261218/out_cbm_af/calib/it3"
+  },
+  {
+   "it": 4,
+   "k": 0.7106950848054879,
+   "mean_area_ha_yr": 140987.0541199343,
+   "share": 0.019883089484853084,
+   "mean_removed_tC_yr": 4023580.8416161514,
+   "dir": "/fs/scratch/PUOM0008/crsfaaron/mmframe/h2pct_20261218/out_cbm_af/calib/it4"
+  },
+  {
+   "it": 5,
+   "k": 0.7133807362119153,
+   "mean_area_ha_yr": 142077.0113686634,
+   "share": 0.020036803722280224,
+   "mean_removed_tC_yr": 4028888.3212563037,
+   "dir": "/fs/scratch/PUOM0008/crsfaaron/mmframe/h2pct_20261218/out_cbm_af/calib/it5"
+  }
+ ],
+ "chosen": {
+  "it": 5,
+  "k": 0.7133807362119153,
+  "mean_area_ha_yr": 142077.0113686634,
+  "share": 0.020036803722280224,
+  "mean_removed_tC_yr": 4028888.3212563037,
+  "dir": "/fs/scratch/PUOM0008/crsfaaron/mmframe/h2pct_20261218/out_cbm_af/calib/it5"
+ },
+ "k_af": 0.7133807362119153
+}
