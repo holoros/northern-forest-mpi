@@ -1,0 +1,10 @@
+# AcadianGY 14.4 (x144m4e arm of record, Riverwood bridge parity) through code/run_treelist144.py
+engine: acd144
+label: "FVS-ACD 14.4 x144m4e (AcadianGY.R md5 a6a8a72e): treemort.v143 lref ln5, sdimax cap, CR acd143, dg v143e, dht v143d, v144 mort and beech sprout on, ingrowth v144 off, x142 gseq_noG survival S3"
+pins:
+  engine_R: {path: /fs/scratch/PUOM0008/crsfaaron/mmframe/a2_acd144/engine/AcadianGY.R, md5: a6a8a72efa8e9594fdda54eded5d0c08}
+  chunk_R: {path: /fs/scratch/PUOM0008/crsfaaron/mmframe/a2_acd144/code/acd144_state_chunk.R, md5: 46dfd6af264530a96fe7a53059c4db58}
+calibration_domain:
+  status: in_domain
+  reason: "AcadianGY x144m4e production file with bridge switches, Maine AOI; csi from SICOND (SIBASE 50) else 14 m, ESI and SDImax and L3 by PLT_CN maps (D15)"
+  fitted: "see PREREG_acd144 and AMENDMENT_A3_statewide_cardinal_20261203"
