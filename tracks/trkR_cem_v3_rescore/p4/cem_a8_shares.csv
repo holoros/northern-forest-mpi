@@ -1,0 +1,7 @@
+state,runs,subject_conditions,fallback_untreated,fallback_share,treated_match_share,a8_flag_mostly_untreated,same_location_matches,treated_pool_min
+ME,20,1471,1357,0.9225,0.0775,True,0,1675
+NH,16,199,181,0.9095,0.0905,True,0,1787
+VT,15,203,190,0.936,0.064,True,0,1785
+MI,18,1312,1235,0.9413,0.0587,True,0,4295
+WI,18,2195,2066,0.9412,0.0588,True,0,4286
+MN,20,1108,1053,0.9504,0.0496,True,0,4390
