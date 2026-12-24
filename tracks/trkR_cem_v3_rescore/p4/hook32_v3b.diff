@@ -1,0 +1,18 @@
+--- cem_engine_shared_v3/hooks/32_treated_c5_donors.R	2026-11-06 06:37:47.166931376 -0400
++++ cem_engine_shared_v3b/hooks/32_treated_c5_donors.R	2026-12-22 21:06:12.081229131 -0400
+@@ -63,6 +63,7 @@
+       mt <- as.integer(Sys.getenv("CEM_H_MIN_TREATED", "20"))
+       td <- get(".H_TD", envir = globalenv())
+       r1 <- .orig_rcm(subjects, td, cfg)
++      if (nrow(r1$all_matches) && max(r1$all_matches$subject_row) > 1e5) { r1$all_matches$subject_row <- as.integer(r1$all_matches$subject_row - 1e6 * r1$all_matches$cem_iteration); stopifnot(max(r1$all_matches$subject_row) <= nrow(subjects), min(r1$all_matches$subject_row) >= 1L) }  # v3b: undo engine_seeded_v3 pass offset
+       ns <- nrow(subjects); m1 <- r1$all_matches
+       nt <- tabulate(m1$subject_row, nbins = ns)
+       it <- rep(NA_integer_, ns); if (nrow(m1)) it[m1$subject_row] <- m1$cem_iteration
+@@ -72,6 +73,7 @@
+       if (any(fb)) {
+         s2 <- subjects[fb, , drop = FALSE]; s2$rsc_class <- NULL
+         r2 <- .orig_rcm(s2, remeasured, cfg)
++      if (nrow(r2$all_matches) && max(r2$all_matches$subject_row) > 1e5) { r2$all_matches$subject_row <- as.integer(r2$all_matches$subject_row - 1e6 * r2$all_matches$cem_iteration); stopifnot(max(r2$all_matches$subject_row) <= nrow(s2), min(r2$all_matches$subject_row) >= 1L) }  # v3b: undo engine_seeded_v3 pass offset
+         m2 <- r2$all_matches; m2$donor_idx <- m2$donor_idx + nd1; m2$subject_row <- which(fb)[m2$subject_row]
+         if (".cem_sid" %in% names(m2)) m2$.cem_sid <- m2$subject_row
+         d2 <- r2$donors; d2$donor_id <- d2$donor_id + nd1
