@@ -1,0 +1,5 @@
+# trkT addendum 3 (24 Dec 2026)
+
+- s2_components_cemv3.py: tools/s2_components.py with the CEM slot read from runs/cem_v3 (FAST_P5), six states through fbq. fig2_components_cemv3.csv is the concatenated output (path scorer_draws is the Figure 2 basis). Against data/fig2_components.csv only the CEM rows (largest change 0.023 in a ratio) and the state ensemble rows (0.005) differ; every other model is identical. The script's reproduction check against the stored scores is printed, not asserted, because the CEM and ensemble pillars changed with CEM v3; the printed row list is uninformative (it lists column names) and the comparison above is the check.
+- Manuscript effect: CEM uncut mortality in Wisconsin moves from 1.040 to 1.045, so the range across OSM, AcadianGY, CEM and CBM reads 1.05 to 2.12. CEM cut-plot net growth (0.85 to 1.03), the three states whose interval covers 1, and the ensemble ranges are unchanged at printed precision. Figure 2 was not redrawn.
+- horizon_counts.py: counts hindcast chains per horizon in a loaded state bundle.
