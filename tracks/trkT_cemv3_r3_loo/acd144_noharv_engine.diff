@@ -1,0 +1,4 @@
+3102c3102
+<                     use.mort.harvest.v144 = TRUE,
+---
+>                     use.mort.harvest.v144 = FALSE,   # 24 Dec 2026 diagnostic copy: post-harvest hazard multiplier off; nothing else changed
