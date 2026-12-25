@@ -1,0 +1,36 @@
+--- SiteCohorts_orig.cs	2026-12-25 03:35:47.053725000 -0500
++++ src/SiteCohorts.cs	2026-12-25 03:35:47.097619000 -0500
+@@ -511,6 +511,12 @@
+                 while (runAgain)
+                 {
+                     attempts++;
++                    if (attempts > 10)  // PATCH-F P2
++                    {
++                        Globals.ModelCore.UI.WriteLine("PATCH-F outer exit: community " + initialCommunity.MapCode + " attempts " + attempts);
++                        runAgain = false;
++                        break;
++                    }
+                     bool badSpinup = false;
+                     // Sort cohorts into layers                    
+                     List<List<double>> cohortBins = GetBinsByCohort(CohortMaxBiomassList);
+@@ -726,6 +732,7 @@
+                         float lastDiff = diff;
+                         bool match = (Math.Abs(tempBiomass - targetBiomass) < 2);
+                         float multiplierRoot = 1f;
++                        int patchFCount = 0;  // PATCH-F P1
+                         while (!match)
+                         {
+                             float multiplier = multiplierRoot;
+@@ -772,6 +779,12 @@
+                             //match = ((int)tempBiomass == (int)targetBiomass);
+ 
+                             match = (Math.Abs(tempBiomass - targetBiomass) < 2);
++                            patchFCount++;  // PATCH-F P1 (PERSEUS-ME addendum F): iteration limit and NaN exit, as the loop below already has
++                            if (float.IsNaN(tempBiomass) || patchFCount > 1000)
++                            {
++                                Globals.ModelCore.UI.WriteLine("PATCH-F inner exit: community " + initialCommunity.MapCode + " age " + cohort.Age + " target " + targetBiomass + " trial " + tempBiomass + " iterations " + patchFCount);
++                                break;
++                            }
+                         }
+ 
+                         cohort.ChangeBiomass((int)Math.Round((newTotalBiomass - cohort.TotalBiomass) * 1f / (1f)));
