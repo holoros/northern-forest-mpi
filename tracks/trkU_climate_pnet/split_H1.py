@@ -11,6 +11,6 @@ for (h,y),r in p.iterrows():
             ref=r['ref'];f=r[f'{g}_{s}'];cl=r[f'{g}_{s}_climonly'];co=r[f'{s}_co2only']
             e=lambda x:100*(x-ref)/ref
             rows.append(dict(harvest=h,year=y,gcm=g,ssp=s,ref_TgC=ref,full_TgC=f,climonly_TgC=cl,co2only_TgC=co,
-              full_pct=e(f),climonly_pct=e(cl),co2only_pct=e(co),residual_pp=e(f)-e(cl)-e(co)))
+              full_eff_TgC=f-ref,climonly_eff_TgC=cl-ref,co2only_eff_TgC=co-ref,full_pct=e(f),climonly_pct=e(cl),co2only_pct=e(co),residual_pp=e(f)-e(cl)-e(co)))
 o=pd.DataFrame(rows).round(3); o.to_csv(A+'pnet_split_H1.csv',index=False)
 print(o.drop(columns=['full_TgC','climonly_TgC','co2only_TgC']).to_string(index=False))

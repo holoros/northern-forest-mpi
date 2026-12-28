@@ -1,0 +1,17 @@
+spinup,harvest,year,mean,min,max
+SpinupLayers,bau_fia_matched,2025,347.6,347.59,347.61
+SpinupLayers,bau_fia_matched,2030,327.27,327.22,327.36
+SpinupLayers,bau_fia_matched,2075,490.83,489.87,491.35
+SpinupLayers,bau_fia_matched,2125,489.75,489.08,490.65
+SpinupLayers,no_harvest,2025,347.6,347.59,347.61
+SpinupLayers,no_harvest,2030,351.15,351.11,351.19
+SpinupLayers,no_harvest,2075,691.78,691.73,691.85
+SpinupLayers,no_harvest,2125,825.3,825.21,825.47
+NoSpinup,bau_fia_matched,2025,346.08,346.08,346.08
+NoSpinup,bau_fia_matched,2030,298.63,298.34,298.78
+NoSpinup,bau_fia_matched,2075,490.82,490.48,491.38
+NoSpinup,bau_fia_matched,2125,495.06,494.96,495.21
+NoSpinup,no_harvest,2025,346.08,346.08,346.08
+NoSpinup,no_harvest,2030,318.54,318.53,318.54
+NoSpinup,no_harvest,2075,686.57,686.54,686.59
+NoSpinup,no_harvest,2125,828.25,828.15,828.4
