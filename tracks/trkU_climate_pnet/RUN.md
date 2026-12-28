@@ -9,3 +9,5 @@ Maine climate scenario cells with LANDIS-II PnET-Succession, run for Figure 4 of
 - Data: cells_trajectories.csv (statewide sums per cell and year), pnet_trajectories_summary.csv, pnet_effects_summary.csv, pnet_status_summary.csv, calibration_grid_E_nospinup.csv, landis_index_trajectories_2125_summary.csv (the Biomass Succession index cells of 19 Nov 2026, the top row of the figure).
 - Not included: pair-level site values, plot keys and model inputs built from plot data (restricted, server side only); the LANDIS image.
 - Zenodo: draft 24357352 is refreshed after merge; publishing is Aaron's action.
+
+Paths in the Cardinal scripts are left as run (cluster account and user name appear in them). Later addenda H, I and J and deviations DH1 to DH5 are covered in RELEASE_PNET.md and DEVIATIONS_E_F.md.
