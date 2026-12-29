@@ -7,7 +7,7 @@
 #SBATCH --array=0-11
 #SBATCH --output=/users/PUOM0008/crsfaaron/logs/pnet_splitJ_%A_%a.out
 #SBATCH --error=/users/PUOM0008/crsfaaron/logs/pnet_splitJ_%A_%a.err
-# Addendum J. 6 split climates x 2 harvests, seed 1234, SpinupLayers.
+# Addendum J (md5 5e699db63d41deb4aaf800024d377905). 6 split climates x 2 harvests, seed 1234, SpinupLayers.
 B=/fs/scratch/PUOM0008/crsfaaron/perseus_pnet2125; S=/users/PUOM0008/crsfaaron/_scripts/pnet2125; i=$SLURM_ARRAY_TASK_ID; RUNF=/fs/scratch/PUOM0008/crsfaaron/landis2/pnet_succ/bin/pnet_runF.sh
 CL=(MPIESM12HR_ssp245_climonly MPIESM12HR_ssp585_climonly UKESM10LL_ssp245_climonly UKESM10LL_ssp585_climonly ssp245_co2only ssp585_co2only); HV=(bau_fia_matched no_harvest)
 c=${CL[$(( i / 2 ))]}; h=${HV[$(( i % 2 ))]}; s=1234; R=$B/runs_s8_spl/m1.0/${c}_${h}_s$s

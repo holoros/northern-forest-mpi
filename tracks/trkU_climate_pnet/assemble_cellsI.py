@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Addendum G3: statewide trajectories from the PnET-Succession cells (aggregates only).
+"""Addendum I and J: statewide trajectories from the SpinupLayers PnET-Succession cells in runs_s8_spl (aggregates only; adapted from assemble_cellsG.py, whose folder description below is replaced by runs_s8_spl).
 For every cell folder under runs_s8/m*/ and runs_s4/m*/: sum of biomass-TotalBiomass-{t}.tif over active cells, expanded by s^2.
 Tg biomass = sum(g m-2) x 270 m x 270 m x s^2 / 1e12; Tg C = Tg x 0.5 x c_pt (0.933016860922872, IMF convention).
 Output: cells_trajectories_spl.csv, cells_status_spl.csv in perseus_pnet2125/assembled."""

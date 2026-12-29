@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Addendum H follow-on (track 2): aboveground biomass by ecoregion, species group and year for every complete s = 8 cell (aggregates only).
+"""Addendum H follow-on (track 2): aboveground biomass by ecoregion, all species together and year (SpinupLayers cells) for every complete s = 8 cell (aggregates only).
 Sum over active cells of each species biomass map by ecoregion code; Tg = sum(g m-2) x 270 x 270 x 64 / 1e12. Output assembled/eco_total_sums_spl.csv."""
 import os, glob, re, warnings, numpy as np, pandas as pd, rasterio
 warnings.filterwarnings('ignore')
