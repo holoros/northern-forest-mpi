@@ -1,0 +1,4 @@
+option,complete,patchF_exits,Tg_biomass_y0,Tg_biomass_y5,Tg_biomass_y10
+NoSpinup,1,44,741.86,682.82,756.27
+SpinupLayersRescale,1,101,740.1,729.18,810.97
+SpinupLayers,1,48,745.12,752.81,838.14
